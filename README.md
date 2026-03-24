@@ -9,7 +9,6 @@
 I’m a curious developer and student who enjoys building things that blend **data, math, and logic** — whether that’s in **machine learning**, **finance**, or **quantitative analysis**.  
 
 I like solving problems, learning new tools, and turning ideas into projects that actually work.  
-Also: clean code > clever code 😄  
 
 ---
 
@@ -38,15 +37,8 @@ Also: clean code > clever code 😄
 
 ---
 
-### 🎯 Current Goals  
-- Learn more about **ML models** and **data-driven decision making**  
-- Build a few solid **portfolio projects** 
-- Explore **quant & financial tech**  
-
----
-
 ### 📫 Connect  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-liljeblad-519021227/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-liljeblad)  
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/OliverLiljeblad)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/oliverliljeblad)
 [![Twitter](https://img.shields.io/badge/Twitter(X)-000000?logo=x&logoColor=white)](https://twitter.com/OliverLiljeblad)
