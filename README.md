@@ -1,11 +1,11 @@
 ```yaml
-name:       Oliver Artur Liljeblad
+name:       Oliver A Liljeblad
 based_in:   Reading, PA (from Stockholm, Sweden 🇸🇪)
 education:  B.S. Computer Science & Mathematics, Minor Data Analytics
             Albright College — GPA 3.93, Class of 2027
 focus:      Machine Learning · Quantitative Finance · Systems Engineering
 visa:       F-1 — CPT & OPT eligible, no sponsorship required
-seeking:    Summer 2027 internship (NYC · Chicago · Seattle · London)
+seeking:    Summer 2027 internship (NYC · Chicago · Seattle · Dallas · London · Stockholm)
 ```
 
 ---
