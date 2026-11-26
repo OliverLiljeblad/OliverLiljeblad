@@ -1,5 +1,5 @@
 ### Oliver A. Liljeblad
-**B.S. Computer Science & Mathematics (Minor in Data Analytics)** · Albright College `'27` (`3.93 GPA`)  
+**B.S. Computer Science & Mathematics (Minor in Data Analytics)** · Albright College `'27` (`3.89 GPA`)  
 **Focus:** Quantitative Finance · Machine Learning · Low-Level Systems Engineering  
 **Status:** Seeking Summer 2027 Internships/jobs (`Stockholm · NYC · London · EU`) — *F-1 CPT/OPT eligible, no sponsorship required*
 
