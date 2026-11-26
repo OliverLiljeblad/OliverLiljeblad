@@ -1,62 +1,35 @@
-```yaml
-name:       Oliver A Liljeblad
-based_in:   Reading, PA (from Stockholm, Sweden 🇸🇪)
-education:  B.S. Computer Science & Mathematics, Minor Data Analytics
-            Albright College — GPA 3.93, Class of 2027
-focus:      Machine Learning · Quantitative Finance · Systems Engineering
-visa:       F-1 — CPT & OPT eligible, no sponsorship required
-seeking:    Summer 2027 internship (NYC · Chicago · Seattle · Dallas · London · Stockholm)
-```
+### Oliver A. Liljeblad
+**B.S. Computer Science & Mathematics (Minor in Data Analytics)** · Albright College `'27` (`3.93 GPA`)  
+**Focus:** Quantitative Finance · Machine Learning · Low-Level Systems Engineering  
+**Status:** Seeking Summer 2027 Internships (`NYC · Chicago · Seattle · Dallas · London · Stockholm`) — *F-1 CPT/OPT eligible, no sponsorship required*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-liljeblad)
+[![Email](https://img.shields.io/badge/Email-oliver.liljeblad%40live.com-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:oliver.liljeblad@live.com)
 
 ---
 
-I work at two levels: **low-level systems**, where correctness lives in the instruction set, and **data-driven modeling**, where math meets markets.
+I work at two levels: **low-level systems**, where correctness lives in the instruction set, and **quantitative modeling**, where mathematics meets markets. 
 
-Currently technical co-lead on [JMPE](https://github.com/OliverLiljeblad/JMPE) — a full Macintosh Plus emulator implementing the Motorola 68000 architecture from scratch in Java. Separately, I build and deploy ML models for financial applications, run a personal equity portfolio that has grown **41.73% since inception**, and study the mathematics underneath it all.
-
----
-
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [JMPE](https://github.com/OliverLiljeblad/JMPE) | Macintosh Plus emulator — full M68k ISA implementation, CI/CD pipeline, TDD | Java · Gradle · GitHub Actions |
-| [Credit Card Fraud Detection](https://github.com/OliverLiljeblad/credit-card-fraud-detection) | XGBoost classifier with SMOTE, deployed via FastAPI | Python · XGBoost · Scikit-learn · FastAPI |
+Currently technical co-lead on [JMPE](https://github.com/OliverLiljeblad/JMPE) (building a Macintosh Plus emulator from scratch in Java) and Co-Founder & CEO at **Locople**. Outside of engineering, I manage a personal equity portfolio (**+41.73% since inception**) and compete as an NCAA Division III golfer.
 
 ---
 
-### Tech Stack
+### Selected Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=coffeescript&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
-
-**Exploring:** PyTorch · Diffusion Models · Transformer Architectures · Deep Learning
+| Project | Engineering & Quantitative Focus | Stack |
+| :--- | :--- | :--- |
+| **[JMPE](https://github.com/OliverLiljeblad/JMPE)** | **Technical Co-Lead** — Cycle-accurate Macintosh Plus emulator implementing the full Motorola 68000 (M68k) instruction set from scratch with strict TDD and automated CI/CD. | `Java` `Gradle` `GitHub Actions` `JUnit` |
+| **[Option Pricing Engine](https://github.com/OliverLiljeblad/option-pricing)** | Numerical derivatives pricing comparing finite-difference **Black-Scholes PDE** solvers against **Monte Carlo** simulations for European and exotic options, analyzing convergence and Greeks. | `Python` `R` `NumPy` `SciPy` |
+| **[Credit Card Fraud Detection](https://github.com/OliverLiljeblad/credit-card-fraud-detection)** | End-to-end imbalanced classification pipeline using **SMOTE** resampling and hyperparameter-tuned **XGBoost**, served via a low-latency REST inference API. | `Python` `XGBoost` `Scikit-learn` `FastAPI` |
 
 ---
 
-### GitHub Stats
+### Technical Stack
 
-![Oliver's GitHub stats](https://github-readme-stats.vercel.app/api?username=OliverLiljeblad&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OliverLiljeblad&layout=compact&hide_border=true&theme=default)
-
----
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oliver-liljeblad)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:oliver.liljeblad@live.com)
+* **Languages:** Python, Java, R, SQL, C/C++
+* **Quant & ML:** PyTorch, XGBoost, Scikit-learn, NumPy, Pandas, SciPy *(Exploring: Transformers & Diffusion Models)*
+* **Systems & Tooling:** FastAPI, Gradle, Git, GitHub Actions (CI/CD), Linux, JUnit
 
 ---
 
-*Student-athlete — Albright Men's Golf Team 🏌🏼‍♂️*
+*Originally from Stockholm, Sweden 🇸🇪 · NCAA Men's Golf & Student Government Athletics Representative*
