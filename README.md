@@ -14,16 +14,6 @@ Currently technical co-lead on [JMPE](https://github.com/OliverLiljeblad/JMPE) (
 
 ---
 
-### Selected Projects
-
-| Project | Engineering & Quantitative Focus | Stack |
-| :--- | :--- | :--- |
-| **[JMPE](https://github.com/OliverLiljeblad/JMPE)** | **Technical Co-Lead** — Cycle-accurate Macintosh Plus emulator implementing the full Motorola 68000 (M68k) instruction set from scratch with strict TDD and automated CI/CD. | `Java` `Gradle` `GitHub Actions` `JUnit` |
-| **[Option Pricing Engine](https://github.com/OliverLiljeblad/option-pricing)** | Numerical derivatives pricing comparing finite-difference **Black-Scholes PDE** solvers against **Monte Carlo** simulations for European and exotic options, analyzing convergence and Greeks. | `Python` `R` `NumPy` `SciPy` |
-| **[Credit Card Fraud Detection](https://github.com/OliverLiljeblad/credit-card-fraud-detection)** | End-to-end imbalanced classification pipeline using **SMOTE** resampling and hyperparameter-tuned **XGBoost**, served via a low-latency REST inference API. | `Python` `XGBoost` `Scikit-learn` `FastAPI` |
-
----
-
 ### Technical Stack
 
 * **Languages:** Python, Java, R, SQL, C/C++
