@@ -14,7 +14,7 @@ Co-Founder & CEO at **Locople**
 
 ### Technical Stack
 
-* **Languages:** Python, Java, R, SQL, C/C++
+* **Languages:** Python, Java, R, SQL, TypeScript, JavaScript
 * **Quant & ML:** PyTorch, XGBoost, Scikit-learn, NumPy, Pandas, SciPy *(Exploring: Transformers & Diffusion Models)*
 * **Systems & Tooling:** FastAPI, Gradle, Git, GitHub Actions (CI/CD), Linux, JUnit
 
