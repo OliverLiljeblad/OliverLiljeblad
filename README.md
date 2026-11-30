@@ -8,9 +8,7 @@
 
 ---
 
-I work at two levels: **low-level systems**, where correctness lives in the instruction set, and **quantitative modeling**, where mathematics meets markets. 
-
-Currently technical co-lead on [JMPE](https://github.com/OliverLiljeblad/JMPE) (building a Macintosh Plus emulator from scratch in Java) and Co-Founder & CEO at **Locople**. Outside of engineering, I manage a personal equity portfolio (**+41.73% since inception**) and compete as an NCAA Division III golfer.
+Co-Founder & CEO at **Locople**
 
 ---
 
